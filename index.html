@@ -1,0 +1,628 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100817">
+
+    <title>My World | New Year 2027 ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND ANIMATIONS -->
+    <div class="background-glow"></div>
+    <div class="stars" id="stars"></div>
+    <div class="floating-hearts" id="hearts"></div>
+
+
+    <!-- SCREEN 1: WELCOME -->
+    <main class="welcome-screen" id="welcome">
+
+        <div class="top-label">
+            ✦ A LITTLE SOMETHING FOR YOU ✦
+        </div>
+
+        <div class="heart-icon">♡</div>
+
+        <p class="small-text">
+            To someone who makes my world beautiful
+        </p>
+
+        <h1>
+            Hey, <span>My Love</span>...
+        </h1>
+
+        <p class="description">
+            Before we welcome another beautiful year,
+            I have something special to tell you.
+        </p>
+
+        <div class="envelope-wrapper" id="envelopeWrapper">
+
+            <div class="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter">
+                    <span>For You</span>
+                    <span class="letter-heart">♥</span>
+                </div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-heart">♥</div>
+
+            </div>
+
+        </div>
+
+        <button class="surprise-button" id="openSurprise">
+            Open Your Surprise <span>♡</span>
+        </button>
+
+        <p class="bottom-note">
+            Made with all my heart · New Year 2027
+        </p>
+
+    </main>
+
+
+    <!-- SCREEN 2: NEW YEAR COUNTDOWN -->
+    <section class="new-year-section story-screen" id="newYear">
+
+        <div class="newyear-photo-bg"></div>
+
+        <canvas id="fireworksCanvas"></canvas>
+
+        <div class="new-year-container reveal">
+
+            <span class="section-tag">
+                ✦ A NEW CHAPTER BEGINS ✦
+            </span>
+
+            <h2>
+                Hello, <span>2027</span> ✨
+            </h2>
+
+            <p>
+                A new year, new dreams and beautiful memories waiting to happen.
+            </p>
+
+            <div id="countdown"></div>
+
+            <!-- UNLOCKS ONLY AFTER COUNTDOWN -->
+            <button
+                class="next-screen-button"
+                id="afterNewYear"
+                data-next="loveLetter"
+                disabled
+                hidden>
+                Read Something From My Heart ♡
+            </button>
+
+           
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 3: LOVE LETTER -->
+    <section class="love-letter-section story-screen" id="loveLetter">
+
+        <div class="letter-container reveal">
+
+            <span class="section-tag">
+                ✦ SOMETHING FROM MY HEART ✦
+            </span>
+
+            <h2>
+                A Letter <span>For You</span>
+            </h2>
+
+            <p class="letter-intro">
+                Some feelings are too beautiful to keep inside...
+            </p>
+
+            <div class="letter-paper">
+
+                <div class="letter-decoration">♡</div>
+
+                <p class="letter-greeting">
+                    My Dearest Love,
+                </p>
+
+                <div class="letter-content" id="letterContent">
+
+                    <p>
+                        As this beautiful new year begins,
+                        I just want you to know how special you are to me.
+                    </p>
+
+                    <p>
+                        You bring happiness into my ordinary days
+                        and make even the smallest moments meaningful.
+                        Your smile is something I never get tired of seeing.
+                    </p>
+
+                    <p>
+                        I may not always have the perfect words,
+                        but I hope you always feel how much you mean to me.
+                    </p>
+
+                    <p>
+                        In 2027, I wish you endless happiness,
+                        beautiful opportunities, peaceful days
+                        and every dream your heart holds.
+                    </p>
+
+                    <p>
+                        Whatever beautiful chapters life writes next,
+                        I hope they bring you countless reasons to smile.
+                    </p>
+
+                </div>
+
+                <div class="letter-signature">
+
+                    <p>With all my love,</p>
+
+                    <h3>Your Forever Person ❤️</h3>
+
+                </div>
+
+            </div>
+
+            <button class="read-letter-button" id="readLetter">
+                Read My Heart ♡
+            </button>
+
+            <!-- Automatically moves to memories -->
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 4: OUR LITTLE STORY AND PHOTO GALLERY -->
+    <section class="second-screen story-screen" id="surprise">
+
+        <div class="story-container">
+
+            <div class="section-heading reveal">
+
+                <span class="section-tag">
+                    ✦ A STORY CLOSE TO MY HEART ✦
+                </span>
+
+                <h2>
+                    You're My Favourite <span>Story</span>
+                </h2>
+
+                <p>
+                    In a world full of people,
+                    there's one person who makes everything feel special.
+                </p>
+
+            </div>
+
+            <div class="story-intro reveal">
+
+                <span class="intro-heart">♡</span>
+
+                <h3>And that person is you...</h3>
+
+                <p>
+                    You are not just a part of my world.
+                    You make my world beautiful.
+                    Every little moment becomes a memory worth keeping forever.
+                </p>
+
+            </div>
+
+            <div class="memories-heading reveal">
+
+                <span class="section-tag">
+                    OUR BEAUTIFUL MOMENTS
+                </span>
+
+                <h2>
+                    Every Picture Holds <span>A Piece of My Heart</span>
+                </h2>
+
+            </div>
+
+
+            <!-- PHOTO GALLERY -->
+            <div class="memory-grid">
+
+                <div class="memory-card reveal">
+                    <img src="images/memory1.jpeg" alt="Our beautiful memory" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>Written in the Stars</h3>
+                        <p>Maybe the universe knew my heart needed someone like you.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory2.jpeg" alt="A special memory" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>My Favourite Human</h3>
+                        <p>You are my favourite thought in every ordinary day.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory3.jpeg" alt="A lovely moment" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>My Moonlight</h3>
+                        <p>Even the darkest nights feel beautiful when you're my brightest light.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory4.jpeg" alt="A precious memory" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>My Heart's Home</h3>
+                        <p>I found a kind of happiness I never knew I was searching for.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory5.jpeg" alt="A beautiful moment" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>My Golden Hour</h3>
+                        <p>You make every ordinary moment feel extraordinary.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory6.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>Our Next Chapter</h3>
+                        <p>There's still so much happiness waiting for us.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory7.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>A Beauty Beyond Words</h3>
+                        <p>Some beauty doesn't need a description; it simply steals the heart.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory8.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>My Favourite Person</h3>
+                        <p>Among millions of people, you're the one my heart always notices.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory9.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>My Golden Moment</h3>
+                        <p>Even an ordinary moment becomes beautiful when it reminds me of you.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory10.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>Forever in My Heart</h3>
+                        <p>Some people become memories; some become a beautiful part of our hearts.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory11.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>A Smile Worth Everything</h3>
+                        <p>If happiness had a picture, I would want it to look like your smile.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory12.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>Forever My Sunshine</h3>
+                        <p>I don't need perfect moments; I just cherish the moments that include you.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory13.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>A Moment Called Happiness</h3>
+                        <p>You're a beautiful reason behind some of my happiest thoughts.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory14.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>A Little Forever</h3>
+                        <p>A precious person, a thousand feelings, countless beautiful memories.</p>
+                    </div>
+                </div>
+
+                <div class="memory-card reveal">
+                    <img src="images/memory15.jpeg" alt="A memory to remember" loading="lazy">
+                    <div class="memory-caption">
+                        <h3>My Heart's Favourite View</h3>
+                        <p>No matter how many pages life turns, you'll always have a special place in my story.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="story-ending reveal">
+
+                <span>♡</span>
+
+                <p>
+                    And the most beautiful part?
+                    <br>
+                    <strong>Our story isn't over yet...</strong>
+                </p>
+
+            </div>
+
+            <!-- Automatically moves to apology -->
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 5: APOLOGY -->
+    <section class="apology-section story-screen" id="apology">
+
+        <div class="apology-container reveal">
+
+            <span class="section-tag">
+                ✦ A LITTLE SOMETHING I WANT TO SAY ✦
+            </span>
+
+            <h2>
+                I'm Sorry, <span>My Love</span> ♡
+            </h2>
+
+            <p class="apology-intro">
+                Love isn't about never making mistakes.
+                It's about understanding, forgiving and choosing each other.
+            </p>
+
+            <div class="apology-card">
+
+                <div class="apology-heart">♡</div>
+
+                <h3>A Few Sorries From My Heart...</h3>
+
+                <p>
+                    I'm sorry for the times I was rude,
+                    even when you didn't deserve it.
+                </p>
+
+                <p>
+                    I'm sorry for every misunderstanding
+                    that made things difficult between us.
+                </p>
+
+                <p>
+                    I'm sorry for my words whenever they hurt you,
+                    even if I didn't mean to.
+                </p>
+
+                <p>
+                    I'm sorry for the moments I didn't understand your feelings
+                    or listen the way I should have.
+                </p>
+
+                <p>
+                    I know that saying sorry cannot change what happened,
+                    but I truly want to learn from my mistakes and become better.
+                </p>
+
+                <p class="apology-final">
+                    I never want my ego, anger or misunderstandings
+                    to become bigger than the happiness we share.
+                    Your feelings matter to me. ❤️
+                </p>
+
+                <div class="apology-signature">
+
+                    <span>One more time...</span>
+
+                    <h3>I'm Truly Sorry. ❤️</h3>
+
+                </div>
+
+            </div>
+
+            <p class="apology-footer">
+                I don't promise to be perfect.
+                I promise to keep trying to be better.
+            </p>
+
+            <!-- Automatically moves to Forever Question -->
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 6: FOREVER QUESTION -->
+    <section class="story-screen" id="foreverQuestion">
+
+        <div class="forever-content">
+
+            <p class="forever-subtitle">
+                A QUESTION FROM MY HEART
+            </p>
+
+            <h1>HEMA ❤️</h1>
+
+            <h2>I want to hold your hand...</h2>
+
+            <h2 class="forever-highlight">
+                Forever. ♡
+            </h2>
+
+            <p class="forever-question">
+                Will you hold my hand forever?
+            </p>
+
+            <button id="yesForever">
+                YES, FOREVER ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 7: THANK YOU PAGE -->
+    <section class="story-screen" id="thankYouPage">
+
+        <div class="thankyou-photo-bg"></div>
+
+        <div class="thankyou-content">
+
+            <div class="thankyou-heart">❤️</div>
+
+            <h1>Thank You, HEMA</h1>
+
+            <p class="thankyou-line line-one">
+                Thank you for coming into my life.
+            </p>
+
+            <p class="thankyou-line line-two">
+                You are not just a part of my world...
+            </p>
+
+            <h2 class="thankyou-line line-three">
+                You are my another world. 🌍❤️
+            </h2>
+
+            <p class="thankyou-line line-four">
+                Forever holding your hand... ♡
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCREEN 8: FINAL SURPRISE -->
+    <section class="final-section story-screen" id="finalSurprise">
+
+        <!-- ORIGINAL FINAL MESSAGE -->
+        <div class="final-container reveal">
+
+            <span class="section-tag">
+                ✦ MY FINAL WORDS ✦
+            </span>
+
+            <h2>
+                You Will Always Be <span>Special</span> ❤️
+            </h2>
+
+            <p>
+                Thank you for being a beautiful part of my world.
+            </p>
+
+            <h3>
+                Here's to more smiles, more memories
+                and more beautiful moments together.
+            </h3>
+
+            <div class="final-heart">♥</div>
+
+            <p class="final-message">
+                No matter what the new year brings,
+                I hope it brings you happiness, peace and endless reasons to smile.
+            </p>
+
+            <p class="final-signature">
+                Made with all my heart, just for you. ❤️
+            </p>
+
+        </div>
+
+
+        <!-- FINAL ANIMATED ENDING -->
+        <div class="final-ending">
+
+            <!-- HAPPY NEW YEAR COMES FORWARD AND GOES BACK -->
+            <div class="final-greeting">
+
+                <h1>HAPPY NEW YEAR 2027</h1>
+
+                <h2>♡ AMMA ♡</h2>
+
+                <p>I LOVE YOU, AMMA ❤️</p>
+
+            </div>
+
+
+            <!-- THANK YOU APPEARS AT THE END -->
+            <div class="final-thankyou">
+
+                <span class="thankyou-sparkle">
+                    ✦ ✨ ✦
+                </span>
+
+                <h1>THANK YOU ❤️</h1>
+
+                <p>
+                    For being my beautiful world.
+                </p>
+
+                <span class="thankyou-sparkle">
+                    ♡ ✨ ♡
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MUSIC -->
+    <audio
+        id="newYearMusic"
+        src="music/newyear.mp3"
+        preload="auto">
+    </audio>
+
+    <audio
+        id="storyMusic"
+        src="music/chingari.mpeg"
+        preload="auto">
+    </audio>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
