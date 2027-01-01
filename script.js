@@ -1114,10 +1114,7 @@ screens.forEach(screen => {
 });
 
 // Lock the New Year button until midnight.
-if (afterNewYearButton) {
-    afterNewYearButton.disabled = true;
-    afterNewYearButton.hidden = true;
-}
+
 
 // Do not automatically move away from the forever question.
 // It waits for her YES click.
